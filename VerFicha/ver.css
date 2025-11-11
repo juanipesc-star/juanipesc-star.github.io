@@ -1,0 +1,131 @@
+body {
+    font-family: garamond, sans-serif;
+    background-color: #e2e2e2; 
+    padding: 40px;
+    color: #000;
+}
+
+.Cuerpo {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 80%;
+  margin: auto;
+}
+
+.ficha-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  background-color: rgb(243, 243, 243);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: 0.25s;
+}
+
+.ficha-card:hover {
+  background-color: rgb(231, 231, 231);
+}
+
+.ficha-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.1em;
+  margin-bottom: 8px;
+}
+
+.ficha-detalle {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 8px;
+}
+
+.ficha-detalle p {
+  margin: 0;
+  padding: 6px;
+  background-color: #ffffff;
+  border-radius: 4px;
+  font-size: 0.95em;
+}
+
+.ficha-detalle p strong {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 2px;
+  color: #000000;
+}
+
+.acciones {
+  display: flex;
+  gap: 8px;
+}
+
+.acciones button {
+  cursor: pointer;
+  font-size: 1.2em;
+  background: none;
+  border: none;
+}
+
+.ficha-detalle {
+  display: grid;
+  grid-template-areas:
+    "fecha edad dni"
+    "obra plan afiliado"
+    "email telefono telefono"
+    "descripcion descripcion descripcion";
+  gap: 10px;
+}
+
+.campo-fecha     { grid-area: fecha; }
+.campo-edad      { grid-area: edad; }
+.campo-dni       { grid-area: dni; }
+.campo-obra      { grid-area: obra; }
+.campo-plan      { grid-area: plan; }
+.campo-afiliado  { grid-area: afiliado; }
+.campo-email     { grid-area: email; }
+.campo-telefono  { grid-area: telefono; }
+.campo-descripcion { grid-area: descripcion; }
+
+.ficha-detalle p {
+  margin: 0;
+  padding: 6px;
+  background: #ffffff;
+  border-radius: 4px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.botonera {
+  display: flex;
+  justify-content: flex-end; /* o 'flex-start' si querés alinearlos a la izquierda */
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.boton {
+  text-decoration: none;
+  background-color: #0077cc;
+  color: rgb(255, 255, 255);
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+
+}
+
+.boton:hover {
+  background-color: #0099ff;
+}

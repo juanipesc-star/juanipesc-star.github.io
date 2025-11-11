@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fichas guardadas</title>
+  <link rel="stylesheet" href="ver.css" />
+</head>
+<body>
+  <div class="Cuerpo">
+    
+    <main class="ver-fichas">
+      
+        <div class="botonera">
+          <a href="../index.html" class="boton">Inicio</a>
+          <a href="../CompletarFicha/ficha.html" class="boton">Crear Ficha</a>
+        </div>
+
+    <h1>Fichas de Clientes</h1>
+
+    <div clsss="filtro">
+    <select id="campoBusqueda">
+    <option value="todos">Todos</option>
+    <option value="nombre">Nombre</option>
+    <option value="apellido">Apellido</option>
+    <option value="dni">DNI</option>
+    <option value="obraSocial">Obra Social</option>
+    <!-- podés agregar más -->
+    </select>
+      <input type="text" id="busqueda" placeholder="Buscar..." />
+    </div>
+
+    <div id="contenedorFichas" class="fichas-listado"></div>
+      <p id="mensajeVacio" style="display:none; text-align:center; margin-top:20px;">No hay fichas guardadas aún.</p>
+
+
+      <p id="mensajeVacio" style="display:none; text-align:center; margin-top:20px;">No hay fichas guardadas aún.</p>
+
+    
+    </main>
+  </div>
+  <script src="ver.js"></script>
+</body>
+</html>

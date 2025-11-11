@@ -1,0 +1,405 @@
+body {
+    font-family: garamond, sans-serif;
+    background-color: #e2e2e2; 
+    padding: 40px;
+    color: #000;
+}
+
+.Fondo{
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    max-width: 100%;
+    margin: auto;
+}
+
+/* ocultos */
+
+.oculto {
+  display: none;
+}
+
+
+/* Botonera */
+
+.botonera {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    gap: 10px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 10px ;
+    max-width: 100%;
+  
+}
+
+.boton {
+    background-color: #0077cc; 
+    color: white; 
+    border: none; 
+    padding: 10px 20px; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    font-size: 16px; 
+    font-weight: bold;
+    text-decoration: none;
+     
+}
+
+.buttonAG {
+    background-color: #4CAF50; 
+    color: white; 
+    border: none; 
+    padding: 10px 20px; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    font-size: 16px; 
+    font-weight: bold;    
+ 
+}
+
+.buttonSel {
+    background-color: #4CAF50; 
+    color: white; 
+    border: none; 
+    padding: 10px 20px; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    font-size: 16px; 
+    font-weight: bold;
+
+}
+
+/* FIN BOTONERA */
+
+/* MODALES */
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000; 
+}
+
+.modal.oculto {
+  display: none; 
+  opacity: 0;
+  pointer-events: none;
+}
+
+.modal.activo {  
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/*.modal-nuevo, .modal-editar {
+  background-color: #e2e2e2;
+  border-radius: 8px;
+  min-width: 50%;
+  max-width: 90%;
+  margin: auto;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  padding: 20px;
+}
+*/
+/* nuevo producto */
+
+.modal-nuevo { /* Caja Contenedora de panel nuevo producto */
+  background-color: #ffffff;
+  border-radius: 40px;
+  min-width: 50%;
+  max-width: 90%;
+  margin: auto;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  padding: 20px;
+}
+
+.modal-nuevo h3 {
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding-top: 10px;
+}
+
+#formNuevo {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+}
+
+.input_nuevo {
+    padding: 10px;
+    border: 0;
+    background-color: #dddddd;
+    border-radius: 4px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+
+}
+
+.acciones-nuevo {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+
+.btn-agregar {
+    background-color: #4CAF50; 
+    color: white; 
+    border: none; 
+    padding: 10px 20px; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    font-size: 16px; 
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.btn-cancelar { /* SE COMPARTE CON EDITAR Y AGREGAR  */
+    background-color: #f44336; 
+    color: white; 
+    border: none; 
+    padding: 10px 20px; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    font-size: 16px; 
+    font-weight: bold;
+  
+}
+
+.drop-area {
+  border: 2px dashed #aaa;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.drop-area:hover {
+  background-color: #e0f7fa;
+}
+
+#previewFoto {
+  width: 120px;
+  height: auto;
+  margin-top: 10px;
+  border-radius: 6px;
+  box-shadow: 0 0 4px rgba(0,0,0,0.2);
+  display: block;
+  object-fit: cover;
+}
+
+/* FIN DE NUEVO PRODUCTO*/
+
+/* INICIO EDITAR */
+
+
+
+.modal-editar { /* Caja Contenedora de panel editar producto */
+  background-color: #ffffff;
+  border-radius: 40px;
+  min-width: 50%;
+  max-width: 90%;
+  margin: auto;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  padding: 20px;
+}
+
+.modal-editar h3 {
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding-top: 10px;
+}
+
+#formEditar {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+}
+
+.acciones-editar {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.input_edit {
+    padding: 10px;
+    border: 0;
+    background-color: #dddddd;
+    border-radius: 4px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+
+
+}
+
+.btn-guardar {
+    background-color: #4CAF50; 
+    color: white; 
+    border: none; 
+    padding: 10px 20px; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    font-size: 16px; 
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.drop-area {
+  border: 2px dashed #aaa;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.drop-area:hover {
+  background-color: #e0f7fa;
+}
+
+#previewEditar {
+  width: 120px;
+  height: auto;
+  margin-top: 10px;
+  border-radius: 6px;
+  box-shadow: 0 0 4px rgba(0,0,0,0.2);
+  display: block;
+  object-fit: cover;
+}
+
+
+
+/* FIN EDITAR */
+
+/* TABLA STOCK GENERAL */
+
+.editar { /* Boton editar en cada producto */
+    background-color: #ff8800; 
+    color: white; 
+    border: none; 
+    padding: 10px 20px; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    font-size: 10px; 
+    font-weight: bold;
+    margin-right: 10px;  
+}
+
+#listaProductos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+}
+
+
+.producto-card {
+  width: 220px;
+  padding: 10px;
+  margin: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.1);
+  background-color: #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  box-sizing: border-box;
+}
+
+.producto-card img {
+  width: 100%;
+  max-width: 120px;
+  height: 100%;
+  max-height: 120px ;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 0 4px rgba(0,0,0,0.1);
+}
+
+.producto-card h3 {
+  font-size: 1rem;
+  margin: 0;
+  text-align: center;
+}
+
+.producto-card p {
+  font-size: 0.9rem;
+  margin: 0;
+  text-align: center;
+}
+
+.producto-card button.editar {
+  margin-top: 6px;
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.producto-card input[type="checkbox"] {
+  margin-top: 4px;
+  transform: scale(1.2);
+}
+
+
+.producto-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  transition: all 0.1s ease;
+}
+
+
+
+input[type="checkbox"] {
+  width: 30px;
+  height: 30px;
+}
+
+
+
+/*barra busqueda*/
+
+/*Contador*/
+
+.contador {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+  justify-content: center;
+}
+
+.contador button {
+  padding: 4px 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.contador .cantidad {
+  font-weight: bold;
+  font-size: 1rem;
+  min-width: 24px;
+  text-align: center;
+}

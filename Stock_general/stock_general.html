@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock General</title>
+    <link rel="stylesheet" href="stock_general.css">
+</head>
+<body>
+<Div class="Fondo">
+    <h2>📦 Gestión de Stock</h2>
+
+        <div class="botonera">
+            <a href="../index.html" class="boton">Inicio</a>
+            <button id="abrirModal" class="buttonAG">Agregar producto</button>
+            <button id="modoSeleccion" class="buttonSel">🟩 Seleccionar productos</button>
+            <button id="eliminarSeleccionados" class="oculto">Eliminar seleccionados</button>
+        </div>
+
+
+
+
+<!-- MODAL NUEVO PRODUCTO -->
+<div id="modalNuevo" class="modal oculto">
+  <div class="modal-nuevo">
+    <h3>➕ Nuevo producto</h3>
+    <form id="formNuevo">
+      <label for="nuevoNombre">Nombre del producto</label>
+        <input type="text" id="nuevoNombre" class="input_nuevo" placeholder="Nombre del producto" required />
+      <label for="nuevoID">ID</label>
+        <input type="text" id="nuevoID" class="input_nuevo" placeholder="ID del producto" required />
+      <label for="nuevoFoto">Foto</label>
+        <div id="dropArea" class="drop-area">
+          <p>📁 Arrastrá una imagen aquí o hacé clic</p>
+          <input type="file" id="nuevoFoto" accept="image/*" hidden />
+          <img id="previewFoto" src="" alt="" style="max-width: 100%; margin-top: 10px; display: none;" />
+        </div>
+
+      <div class="acciones-nuevo">
+        <button type="submit" class="btn-agregar">Agregar</button>
+        <button type="button" id="cerrarNuevo" class="btn-cancelar">Cancelar</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- MODAL EDITAR PRODUCTO -->
+<div id="modalEditar" class="modal oculto">
+  <div class="modal-editar">
+    <h3>✏️ Editar producto</h3>
+    <form id="formEditar">
+      <label for="editarNombre">Nombre del producto</label>
+      <input type="text" id="editarNombre" class="input_edit" required />
+
+      <label for="editarID">ID</label>
+      <input type="text" id="editarID" class="input_edit" required />
+
+      <label for="editarFoto">Imagen</label>
+      <div id="dropAreaEditar" class="drop-area">
+        <p>📁 Arrastrá una imagen aquí o hacé clic</p>
+        <input type="file" id="editarFoto" accept="image/*" hidden />
+        <img id="previewEditar" src="" alt="" style="max-width: 100%; margin-top: 10px; display: none;" />
+      </div>
+
+
+      <div class="acciones-editar">
+        <button type="submit" class="btn-guardar">Guardar</button>
+        <button type="button" id="cerrarEditar" class="btn-cancelar">Cancelar</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+  <div class="barra-busqueda">
+    <input type="text" id="busqueda" placeholder="🔍 Buscar por nombre o ID..." />
+
+<div id="listaProductos">
+
+  </div>
+
+</div>
+
+</Div>
+
+
+<script src="stock_general.js"></script>
+
+
+
+</body>
+</html>

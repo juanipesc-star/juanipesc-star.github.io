@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha Clientes Carga</title>
+    <link rel="stylesheet" href="ficha.css">
+</head>
+<body>
+
+    
+   
+
+
+    <form id="plantilla-formulario">
+
+        <div class="botonera">
+            <a href="../index.html" class="boton">Inicio</a>
+            <a href="../VerFicha/ver.html" class="boton">Ver Fichas</a>
+        </div>
+
+        <H1>Cargar Ficha</H1>
+
+
+
+
+        <div class="obraGroup">
+             <div class="gobra">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre_Cliente" name="nombre" placeholder="Nombre" required>
+            </div>
+
+            <div class="gobra">
+                <label for="apellido">Apellido</label>
+                <input type="text" id="apellido_Cliente" name="apellido" placeholder="Apellido" required>
+            </div>
+        </div>
+
+        <div class="fila-doble">
+             <div class="grupo">
+                <label for="edad">Edad</label>
+                <input type="number" id="edad" name="edad" placeholder="Edad" class="input-corto" readonly>
+            </div>
+
+            <div class="grupo">
+                <label for="fecha_nacimiento">Fecha de nacimiento</label>
+                <input type="text" id="fecha_nacimiento" name="fecha_nacimiento" placeholder="DD/MM/YYYY" required>
+            </div>
+
+            
+            <div class="grupo">
+                <label for="dni">DNI</label>
+                <input type="text" id="dni" name="dni" placeholder="DNI" required>
+            </div>
+        </div>
+
+        <div class="obraGroup">
+            
+            <div class="gobra">
+                <label for="Obra Social">Obra social</label>
+                <input type="text" list="obras_sociales" id="obra_Social_Cliente" name="obraSocial" placeholder="Obra Social" required>
+                    <datalist id="obras_sociales">
+                        <option value="OSDE">
+                        <option value="Swiss Medical">
+                        <option value="Galeno">
+                        <option value="IOMA">
+                        <option value="PAMI">
+                        <option value="OSPE">
+                    </datalist>
+            </div> 
+            
+            <div class="gobra">
+                <label for="Plan de Obra Social">Plan</label>
+                <input type="text" id="Plan_Obra_Social" name="planObraSocial" placeholder="Plan de Obra Social" required>
+            </div>
+
+            <div class="gobra">
+                <label for="Numero de afiliado de obra social">Número de afiliado</label>
+                <input type="text" id="nro_afiliado" name="nro_afiliado" placeholder="Número de Afiliado" required>
+            </div>
+
+        </div>
+
+        <div class="fila-doble">
+            <div class="grupo">
+                <label for="E-mail">E-mail</label>
+                <input type="text" id="E-mail" name="E-mail" placeholder="E-mail" required>
+            </div>
+
+            <div class="grupo">
+                <label for="Telefono">Teléfono</label>
+                <input type="text" id="Telefono" name="Telefono" placeholder="Teléfono" required>
+                <small class="tipoTelefono" id="tipoTelefono" ></small>
+            </div>
+        </div>
+        
+        <label for="Descripcion">Descripcíon</label>
+        <textarea id="descripcion" name="descripcion" placeholder="Descripción..." rows="6" style="width:100%; resize:vertical;" required></textarea>
+
+        <button type="submit">Guardar Ficha de Cliente</button>
+
+        <div id="mensajeGuardado" style="display:none; margin-top:20px; color:green; font-weight:bold;">
+            ✅ Ficha guardada correctamente
+        </div>
+
+
+    </form>
+    <script src="ficha.js"></script>
+</body>
+
+</html>
